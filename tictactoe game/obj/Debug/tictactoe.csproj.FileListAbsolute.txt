@@ -1,0 +1,7 @@
+E:\oop\tictactoe\bin\Debug\tictactoe.exe.config
+E:\oop\tictactoe\bin\Debug\tictactoe.exe
+E:\oop\tictactoe\bin\Debug\tictactoe.pdb
+E:\oop\tictactoe\obj\Debug\tictactoe.csproj.AssemblyReference.cache
+E:\oop\tictactoe\obj\Debug\tictactoe.csproj.CoreCompileInputs.cache
+E:\oop\tictactoe\obj\Debug\tictactoe.exe
+E:\oop\tictactoe\obj\Debug\tictactoe.pdb

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\oop\\tictactoe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE48AED-BC72-4F47-B9FA-D33F5698E413}|tictactoe.csproj|e:\\oop\\tictactoe\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE48AED-BC72-4F47-B9FA-D33F5698E413}|tictactoe.csproj|solutionrelative:game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE48AED-BC72-4F47-B9FA-D33F5698E413}|tictactoe.csproj|e:\\oop\\tictactoe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE48AED-BC72-4F47-B9FA-D33F5698E413}|tictactoe.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE48AED-BC72-4F47-B9FA-D33F5698E413}|tictactoe.csproj|e:\\oop\\tictactoe\\board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE48AED-BC72-4F47-B9FA-D33F5698E413}|tictactoe.csproj|solutionrelative:board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "game.cs",
+              "DocumentMoniker": "E:\\oop\\tictactoe\\game.cs",
+              "RelativeDocumentMoniker": "game.cs",
+              "ToolTip": "E:\\oop\\tictactoe\\game.cs",
+              "RelativeToolTip": "game.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAmwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:57:59.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "board.cs",
+              "DocumentMoniker": "E:\\oop\\tictactoe\\board.cs",
+              "RelativeDocumentMoniker": "board.cs",
+              "ToolTip": "E:\\oop\\tictactoe\\board.cs",
+              "RelativeToolTip": "board.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:55:37.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\oop\\tictactoe\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\oop\\tictactoe\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:52:46.011Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
